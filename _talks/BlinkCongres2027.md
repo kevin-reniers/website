@@ -4,6 +4,6 @@ collection: talks
 type: "Workshop (public outreach)"
 permalink: /talks/BlinkCongres2026
 venue: "De Rijtuigenloods Amersfoort"
-date: 2026-03-10
+date: 2027-03-10
 location: "Amersfoort, Nederland"
 ---
